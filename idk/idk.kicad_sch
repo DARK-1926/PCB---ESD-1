@@ -1,0 +1,1426 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "fdcbbf2f-fa78-47e6-a850-dc6335bc3cc4")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Amplifier_Audio:IR4302"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -7.62 20.955 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "IR4302"
+				(at -7.62 19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:Infineon_PQFN-44-31-5EP_7x7mm_P0.5mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.infineon.com/dgdl/ir4302.pdf?fileId=5546d462533600a4015355d602a9181d"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "PowIRaudio 2 Channel Integrated Analog Input Class D Audio Amplifier, 130W/4ohm, 80V, PQFN-44"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "integrated class d amplifier 2ch"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Infineon*PQFN*5EP*7x7mm*P0.5mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "IR4302_0_1"
+				(rectangle
+					(start -7.62 -15.24)
+					(end 7.62 17.78)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "IR4302_1_1"
+				(pin power_in line
+					(at -10.16 15.24 0)
+					(length 2.54)
+					(name "VAA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 12.7 0)
+					(length 2.54)
+					(name "IN+1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 10.16 0)
+					(length 2.54)
+					(name "IN-1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "COMP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "FAULT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "CLIP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "CSD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 -12.7 0)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 -7.62 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 -10.16 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -17.78 90)
+					(length 2.54)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 90)
+					(length 2.54)
+					(hide yes)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 90)
+					(length 2.54)
+					(hide yes)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 20.32 270)
+					(length 2.54)
+					(name "VP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 -17.78 90)
+					(length 2.54)
+					(name "VN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 10.16 180)
+					(length 2.54)
+					(name "CSH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 7.62 180)
+					(length 2.54)
+					(name "VB1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "VS1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "VS1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 -7.62 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "IR4302_2_1"
+				(pin input line
+					(at -10.16 12.7 0)
+					(length 2.54)
+					(name "IN+2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 10.16 0)
+					(length 2.54)
+					(name "IN-2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "COMP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 20.32 270)
+					(length 2.54)
+					(name "VP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 -17.78 90)
+					(length 2.54)
+					(name "VN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 10.16 180)
+					(length 2.54)
+					(name "CSH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 7.62 180)
+					(length 2.54)
+					(name "VB2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "VS2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "VS2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+10V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+10V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+10V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+10V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+10V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 130.81 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b372783e-1d77-446c-8498-31e156c67604")
+	)
+	(wire
+		(pts
+			(xy 143.51 90.17) (xy 130.81 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e73a4b4-39a4-41ac-a362-b63d750ca1cf")
+	)
+	(wire
+		(pts
+			(xy 130.81 129.54) (xy 120.65 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "220d4374-7185-406c-8ac2-27510ac10c65")
+	)
+	(wire
+		(pts
+			(xy 125.73 91.44) (xy 130.81 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "652f1ce6-bdcd-48a0-8cb8-a2bbb17a03a5")
+	)
+	(wire
+		(pts
+			(xy 143.51 80.01) (xy 143.51 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a6484c6-bb21-4981-be18-e7f0e21b2ffc")
+	)
+	(wire
+		(pts
+			(xy 130.81 91.44) (xy 130.81 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8461ce04-41c7-4974-a78c-2b7bc0eb2bcf")
+	)
+	(wire
+		(pts
+			(xy 144.78 74.93) (xy 144.78 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c731fe5-ea24-47dd-8572-a7615667a515")
+	)
+	(wire
+		(pts
+			(xy 144.78 80.01) (xy 143.51 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfdda8e4-8bd3-4464-9bf5-35242ec886bb")
+	)
+	(wire
+		(pts
+			(xy 130.81 90.17) (xy 130.81 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edf1a9da-2708-47c8-9e4d-2eb9c2f52eaf")
+	)
+	(symbol
+		(lib_id "Amplifier_Audio:IR4302")
+		(at 162.56 96.52 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "133b4987-f419-4c40-927b-985ae48a2282")
+		(property "Reference" "U2"
+			(at 169.7833 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IR4302"
+			(at 169.7833 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:Infineon_PQFN-44-31-5EP_7x7mm_P0.5mm"
+			(at 162.56 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/dgdl/ir4302.pdf?fileId=5546d462533600a4015355d602a9181d"
+			(at 162.56 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "PowIRaudio 2 Channel Integrated Analog Input Class D Audio Amplifier, 130W/4ohm, 80V, PQFN-44"
+			(at 162.56 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "b4fe6b64-0cd1-4b6b-b4e2-b2f32622ea11")
+		)
+		(pin "14"
+			(uuid "5c82fe32-df10-42a1-8afc-42bf03512635")
+		)
+		(pin "24"
+			(uuid "26f51329-e156-4bf9-9bfb-c1ede86a5de5")
+		)
+		(pin "2"
+			(uuid "7fb6ddb0-fb0d-45ad-af37-1e7999afcc2c")
+		)
+		(pin "23"
+			(uuid "334ff233-a630-489d-a43f-96ce23881ca0")
+		)
+		(pin "26"
+			(uuid "a541b5ed-4387-4e9f-beaa-7558a4bcad2a")
+		)
+		(pin "27"
+			(uuid "83d7599f-490d-44b1-bb2f-199899df0ab2")
+		)
+		(pin "22"
+			(uuid "804c889e-a0e4-48fe-9f71-1ac987cc1fd5")
+		)
+		(pin "25"
+			(uuid "283c6ade-063f-4320-84da-fdc4219baf67")
+		)
+		(pin "4"
+			(uuid "5c260fd0-dc88-4ca0-a92c-c504ae8a5d94")
+		)
+		(pin "18"
+			(uuid "3b81f412-8317-4cad-ac99-89fee3dae601")
+		)
+		(pin "1"
+			(uuid "dcfa90d4-4b39-45aa-a28b-149ecb754376")
+		)
+		(pin "20"
+			(uuid "b24bd73f-2a91-48f8-bf14-188079189100")
+		)
+		(pin "30"
+			(uuid "383c7fe9-8185-4d4b-b663-1c8dd2990d60")
+		)
+		(pin "28"
+			(uuid "ae12e0c9-5bf2-4024-80a7-f2a549ee3c49")
+		)
+		(pin "10"
+			(uuid "724204dd-e4d9-4454-809f-55889ba256ac")
+		)
+		(pin "6"
+			(uuid "b7ecde4f-b486-42aa-8d56-d2cda805a508")
+		)
+		(pin "29"
+			(uuid "2e61f74b-5756-4d10-a960-528312a06011")
+		)
+		(pin "7"
+			(uuid "e32e482d-6f68-451f-9dca-5b9e61e30190")
+		)
+		(pin "5"
+			(uuid "219f65a9-d36b-4c1d-9852-24759634b202")
+		)
+		(pin "13"
+			(uuid "b40c6675-3e68-4fd0-a5dd-c513657904db")
+		)
+		(pin "8"
+			(uuid "db9865bb-61a0-4624-bad1-ba8cfdf3d324")
+		)
+		(pin "11"
+			(uuid "ba86f91e-0d23-4428-ab03-2754a21d7dc3")
+		)
+		(pin "9"
+			(uuid "9388eb9d-360f-4606-b094-5cd377859345")
+		)
+		(pin "15"
+			(uuid "7551b488-4ba4-4efb-94b3-80aa6674edc6")
+		)
+		(pin "31"
+			(uuid "9f40c968-20d5-40e8-8535-3e78b637a19d")
+		)
+		(pin "19"
+			(uuid "f1bb2e7f-758a-4df3-a014-4858a73c6a22")
+		)
+		(pin "16"
+			(uuid "13076e82-a22e-4824-8890-828ccf09baae")
+		)
+		(pin "17"
+			(uuid "b0d4032e-c223-4a43-a3ad-08cc31cab446")
+		)
+		(pin "12"
+			(uuid "dcd3b5e8-ca23-4f2c-9a78-bd7116aeac7d")
+		)
+		(pin "21"
+			(uuid "82d162ff-718a-45cf-b6c4-e3036e8c4f4c")
+		)
+		(instances
+			(project ""
+				(path "/fdcbbf2f-fa78-47e6-a850-dc6335bc3cc4"
+					(reference "U2")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+10V")
+		(at 144.78 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27c0e5b2-ae91-4d0a-a6e9-8581f975ee13")
+		(property "Reference" "#PWR01"
+			(at 144.78 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+10V"
+			(at 144.78 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+10V\""
+			(at 144.78 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b0c7f23d-7ce2-4f61-884b-d13a2e394d48")
+		)
+		(instances
+			(project ""
+				(path "/fdcbbf2f-fa78-47e6-a850-dc6335bc3cc4"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Audio:IR4302")
+		(at 115.57 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2df19c62-a3c1-4f63-894d-aaa6b15db48f")
+		(property "Reference" "U1"
+			(at 122.7933 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IR4302"
+			(at 122.7933 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:Infineon_PQFN-44-31-5EP_7x7mm_P0.5mm"
+			(at 115.57 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/dgdl/ir4302.pdf?fileId=5546d462533600a4015355d602a9181d"
+			(at 115.57 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "PowIRaudio 2 Channel Integrated Analog Input Class D Audio Amplifier, 130W/4ohm, 80V, PQFN-44"
+			(at 115.57 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9553d6fa-46a1-4fa5-a07a-6c7d44c06563")
+		)
+		(pin "28"
+			(uuid "81fbe768-d8de-4af6-9110-197203b410da")
+		)
+		(pin "21"
+			(uuid "b88535db-5f5d-409f-883f-9c3f46a1c9b5")
+		)
+		(pin "10"
+			(uuid "d4ca6efd-7bca-4478-90c6-d50146976ded")
+		)
+		(pin "7"
+			(uuid "97ec7a79-046e-4a4a-9d7c-a37c5a2673d6")
+		)
+		(pin "6"
+			(uuid "b37697cd-cb6c-47b6-b9fb-36412287f4f5")
+		)
+		(pin "13"
+			(uuid "d00f1222-127b-4ec1-aa80-9bcf385b1c10")
+		)
+		(pin "8"
+			(uuid "6e5841f9-07d1-4a51-be27-9c135cb7e4f0")
+		)
+		(pin "31"
+			(uuid "ff5ad2b3-c611-4815-9514-dd402c009b6c")
+		)
+		(pin "30"
+			(uuid "f9dc3b12-e86a-4ffd-a69f-51151b7f36ca")
+		)
+		(pin "9"
+			(uuid "08a82533-40e6-4156-b45f-4f92ca779c47")
+		)
+		(pin "12"
+			(uuid "cb3023a9-0328-4a5f-b7c9-57e8596504df")
+		)
+		(pin "5"
+			(uuid "9d357bff-4f4d-4379-ab2b-5bafdaa73d44")
+		)
+		(pin "11"
+			(uuid "d5f762a1-f67e-446c-bdf6-d95be6a33758")
+		)
+		(pin "29"
+			(uuid "c98c22e5-79a0-4fc0-93e2-d39375796b75")
+		)
+		(pin "15"
+			(uuid "3b222547-6f68-41bc-a95b-c781ad1bc81f")
+		)
+		(pin "19"
+			(uuid "667cee0a-c7b0-46d7-9c1e-67f7795d9053")
+		)
+		(pin "16"
+			(uuid "e60130f5-fe52-4757-aaf1-0589ad77cebe")
+		)
+		(pin "17"
+			(uuid "8631b7ef-210c-475c-b96f-a4627ee63b0b")
+		)
+		(pin "2"
+			(uuid "e7561228-6992-4b69-8fc6-3e74b1d34072")
+		)
+		(pin "25"
+			(uuid "ec1a128d-98ae-41bd-9911-4ef340e0c352")
+		)
+		(pin "27"
+			(uuid "d45a95a9-1ab1-4d3f-862d-7011c4b3eb09")
+		)
+		(pin "4"
+			(uuid "1065c189-c342-4840-9e2f-056887257d12")
+		)
+		(pin "26"
+			(uuid "a34a72cb-115f-4a55-a44d-d3bc10f71148")
+		)
+		(pin "23"
+			(uuid "7920d4e2-d4a2-455e-95e4-0c163bc30d2c")
+		)
+		(pin "22"
+			(uuid "63c3d4b3-ea45-4c35-ac8a-3cec4c7f97d0")
+		)
+		(pin "18"
+			(uuid "e16024a8-6a45-421e-9e03-58dafb9fc0fe")
+		)
+		(pin "14"
+			(uuid "fcf81678-7868-4147-810e-142b94720374")
+		)
+		(pin "24"
+			(uuid "bf0d254e-4ca6-4757-a63f-ab719bdee0fb")
+		)
+		(pin "3"
+			(uuid "f28f4f8f-e654-4492-86e5-474c4f07a360")
+		)
+		(pin "20"
+			(uuid "f2a14ff2-97d1-4165-9df1-08aff5072e33")
+		)
+		(instances
+			(project ""
+				(path "/fdcbbf2f-fa78-47e6-a850-dc6335bc3cc4"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Audio:IR4302")
+		(at 110.49 129.54 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d28a1bd2-d7ba-4acf-96d4-55873754a525")
+		(property "Reference" "U1"
+			(at 117.7133 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IR4302"
+			(at 117.7133 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:Infineon_PQFN-44-31-5EP_7x7mm_P0.5mm"
+			(at 110.49 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/dgdl/ir4302.pdf?fileId=5546d462533600a4015355d602a9181d"
+			(at 110.49 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "PowIRaudio 2 Channel Integrated Analog Input Class D Audio Amplifier, 130W/4ohm, 80V, PQFN-44"
+			(at 110.49 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9553d6fa-46a1-4fa5-a07a-6c7d44c06563")
+		)
+		(pin "28"
+			(uuid "81fbe768-d8de-4af6-9110-197203b410da")
+		)
+		(pin "21"
+			(uuid "b88535db-5f5d-409f-883f-9c3f46a1c9b5")
+		)
+		(pin "10"
+			(uuid "d4ca6efd-7bca-4478-90c6-d50146976ded")
+		)
+		(pin "7"
+			(uuid "97ec7a79-046e-4a4a-9d7c-a37c5a2673d6")
+		)
+		(pin "6"
+			(uuid "b37697cd-cb6c-47b6-b9fb-36412287f4f5")
+		)
+		(pin "13"
+			(uuid "d00f1222-127b-4ec1-aa80-9bcf385b1c10")
+		)
+		(pin "8"
+			(uuid "6e5841f9-07d1-4a51-be27-9c135cb7e4f0")
+		)
+		(pin "31"
+			(uuid "ff5ad2b3-c611-4815-9514-dd402c009b6c")
+		)
+		(pin "30"
+			(uuid "f9dc3b12-e86a-4ffd-a69f-51151b7f36ca")
+		)
+		(pin "9"
+			(uuid "08a82533-40e6-4156-b45f-4f92ca779c47")
+		)
+		(pin "12"
+			(uuid "cb3023a9-0328-4a5f-b7c9-57e8596504df")
+		)
+		(pin "5"
+			(uuid "9d357bff-4f4d-4379-ab2b-5bafdaa73d44")
+		)
+		(pin "11"
+			(uuid "d5f762a1-f67e-446c-bdf6-d95be6a33758")
+		)
+		(pin "29"
+			(uuid "c98c22e5-79a0-4fc0-93e2-d39375796b75")
+		)
+		(pin "15"
+			(uuid "3b222547-6f68-41bc-a95b-c781ad1bc81f")
+		)
+		(pin "19"
+			(uuid "667cee0a-c7b0-46d7-9c1e-67f7795d9053")
+		)
+		(pin "16"
+			(uuid "e60130f5-fe52-4757-aaf1-0589ad77cebe")
+		)
+		(pin "17"
+			(uuid "8631b7ef-210c-475c-b96f-a4627ee63b0b")
+		)
+		(pin "2"
+			(uuid "e7561228-6992-4b69-8fc6-3e74b1d34072")
+		)
+		(pin "25"
+			(uuid "ec1a128d-98ae-41bd-9911-4ef340e0c352")
+		)
+		(pin "27"
+			(uuid "d45a95a9-1ab1-4d3f-862d-7011c4b3eb09")
+		)
+		(pin "4"
+			(uuid "1065c189-c342-4840-9e2f-056887257d12")
+		)
+		(pin "26"
+			(uuid "a34a72cb-115f-4a55-a44d-d3bc10f71148")
+		)
+		(pin "23"
+			(uuid "7920d4e2-d4a2-455e-95e4-0c163bc30d2c")
+		)
+		(pin "22"
+			(uuid "63c3d4b3-ea45-4c35-ac8a-3cec4c7f97d0")
+		)
+		(pin "18"
+			(uuid "e16024a8-6a45-421e-9e03-58dafb9fc0fe")
+		)
+		(pin "14"
+			(uuid "fcf81678-7868-4147-810e-142b94720374")
+		)
+		(pin "24"
+			(uuid "bf0d254e-4ca6-4757-a63f-ab719bdee0fb")
+		)
+		(pin "3"
+			(uuid "f28f4f8f-e654-4492-86e5-474c4f07a360")
+		)
+		(pin "20"
+			(uuid "f2a14ff2-97d1-4165-9df1-08aff5072e33")
+		)
+		(instances
+			(project ""
+				(path "/fdcbbf2f-fa78-47e6-a850-dc6335bc3cc4"
+					(reference "U1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
